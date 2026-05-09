@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FleetManagementApp", "FleetManagementApp\FleetManagementApp.csproj", "{a308c24c-00e4-40c1-96de-b9efc70e86e5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{a308c24c-00e4-40c1-96de-b9efc70e86e5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{a308c24c-00e4-40c1-96de-b9efc70e86e5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{a308c24c-00e4-40c1-96de-b9efc70e86e5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{a308c24c-00e4-40c1-96de-b9efc70e86e5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {a489a9c8-f6e2-4d8c-8c42-51154a7163ce}
+	EndGlobalSection
+EndGlobal
